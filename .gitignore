@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# --- Virtual environment ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- Dotenv (never push API keys) ---
+.env
+.env.*
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- FastAPI / Uvicorn ---
+*.db
+*.sqlite3
+
+# --- Reports / Cache ---
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# --- Python build files ---
+build/
+dist/
+*.egg-info/
+
+# --- Render Deployment ---
+render.yaml.local
